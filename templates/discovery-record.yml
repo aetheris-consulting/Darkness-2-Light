@@ -1,0 +1,60 @@
+# D2L Discovery Record — template
+# Copy per run. Replace empty values. Do not put secrets or restricted raw data
+# in a public repository; use approved references and access-controlled storage.
+
+record_id: ""
+created_at: ""
+operator_or_system: ""
+system_version: ""
+
+question: ""
+purpose: ""
+scope: ""
+time_horizon: ""
+authority_basis: ""
+consequence_level: "unknown"
+execution_mode: "exploration" # exploration | analysis | simulation | validation | review
+
+evidence_boundary:
+  sources_inspected: []
+  sources_unavailable: []
+  date_cutoff: ""
+  collection_limitations: []
+
+items:
+  - item_id: ""
+    kind: "claim" # observation | claim | interpretation | hypothesis | unknown
+    description: ""
+    provenance_refs: []
+    d2l_state: "dark" # dark | grey | light
+    state_rationale: ""
+    intended_use_scope: ""
+    access_or_sensitivity: "not_assessed"
+    limitations: []
+    counterevidence: []
+    validation_needed: []
+
+unknowns:
+  - unknown_id: ""
+    question: ""
+    why_unresolved: ""
+    decision_impact: ""
+    evidence_needed: []
+    current_state: "dark"
+
+review:
+  human_review_required: true
+  reviewer_role: ""
+  reason: ""
+  policy_or_safety_checks: []
+
+endpoint: "preserved_unknown"
+# candidate_for_review | preserved_unknown | needs_more_evidence |
+# human_review_required | revised_method | rejected_claim_or_track |
+# quarantined | scoped_light_candidate | no_commit_recommended
+
+commit_recommendation:
+  recommendation: "no_commit_recommended"
+  authorized_by: ""
+  audit_reference: ""
+  notes: ""
