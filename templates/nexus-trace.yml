@@ -1,0 +1,46 @@
+# Nexus Relational Trace — template
+# Relations are hypotheses or evidence-backed links according to their status;
+# never treat every edge as causal by default.
+
+trace_id: ""
+created_at: ""
+operator_or_system: ""
+focal_question: ""
+scope_boundary: ""
+time_horizon: ""
+source_record_id: ""
+
+nodes:
+  - node_id: ""
+    node_type: "claim" # actor | event | observation | claim | method | workflow | constraint | unknown
+    label: ""
+    provenance_refs: []
+    d2l_state: "dark" # dark | grey | light
+    notes: ""
+
+edges:
+  - edge_id: ""
+    from_node: ""
+    to_node: ""
+    relation_type: "dependency"
+    # observed_association | dependency | mechanism_hypothesis | causal_claim |
+    # constraint | authority | boundary | feedback | other
+    direction: "directed" # directed | bidirectional | temporal
+    time_scope: ""
+    evidence_refs: []
+    status: "candidate" # candidate | supported | contradicted | unresolved
+    confidence_rationale: ""
+    competing_interpretations: []
+
+candidate_origins: []
+possible_downstream_effects: []
+assumptions: []
+contradictions: []
+evidence_requests: []
+unresolved_frontiers: []
+
+reabstraction:
+  proposed_pattern: ""
+  transfer_conditions: []
+  local_exceptions: []
+  status: "candidate"
